@@ -1,0 +1,6 @@
+@ASPHomework3_HostAddress = http://localhost:5082
+
+GET {{ASPHomework3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
